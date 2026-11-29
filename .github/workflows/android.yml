@@ -8,9 +8,6 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: AutoPotsUltimate
 
     steps:
       - name: Checkout code
@@ -35,4 +32,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: AutoPot-Debug-APK
-          path: AutoPotsUltimate/app/build/outputs/apk/debug/*.apk
+          path: "**/outputs/apk/debug/*.apk"
